@@ -124,12 +124,12 @@ const products: { code: string; name: string; cat: string; img: string; tag?: st
   { code: "DG-G03", name: "스트라이프 8×2 골지", cat: "골지", img: "/products/stripe-golgi-navy-real.webp" },
 
   // ── 후라이스 ──────────────────────────────────────────────────────
-  { code: "CM20단사 1×1",    name: "CM20단사 1×1 노스판",     cat: "후라이스", img: "/products/rib-1x1-beige.webp" },
-  { code: "CM20이합 1×1",    name: "CM20이합 1×1 노스판",     cat: "후라이스", img: "/products/rib-1x1-gray.webp" },
+  { code: "CM20단사 1×1",    name: "CM20단사 1×1 노스판",     cat: "후라이스", img: "/products/rib-1x1-beige-flip.webp" },
+  { code: "CM20이합 1×1",    name: "CM20이합 1×1 노스판",     cat: "후라이스", img: "/products/rib-1x1-gray-flip.webp" },
   { code: "CM30단사 1×1",    name: "CM30단사 1×1 노스판",     cat: "후라이스", img: "/products/rib-1x1-white.webp" },
-  { code: "CM30이합 1×1",    name: "CM30이합 1×1 노스판",     cat: "후라이스", img: "/products/rib-1x1-charcoal.webp" },
-  { code: "CM40단사 1×1",    name: "CM40단사 1×1 노스판",     cat: "후라이스", img: "/products/rib-1x1-gray.webp" },
-  { code: "CP CM40 PE75",    name: "CP이중지 CM40 PE75",      cat: "후라이스", img: "/products/daemaru-02.webp" },
+  { code: "CM30이합 1×1",    name: "CM30이합 1×1 노스판",     cat: "후라이스", img: "/products/rib-1x1-charcoal-flip.webp" },
+  { code: "CM40단사 1×1",    name: "CM40단사 1×1 노스판",     cat: "후라이스", img: "/products/rib-1x1-gray-flip.webp" },
+  { code: "CP CM40 PE75",    name: "CP이중지 CM40 PE75",      cat: "후라이스", img: "/products/daemaru-02-flip.webp" },
   { code: "CVC20단사 1×1",   name: "CVC20단사 1×1 노스판",    cat: "후라이스", img: "/products/cvc20-1x1-ivory.webp" },
   { code: "CVC30단사 1×1",   name: "CVC30단사 1×1",           cat: "후라이스", img: "/products/cvc30-1x1-blush.webp" },
   { code: "CVC30이합 노스판", name: "CVC30이합 노스판",        cat: "후라이스", img: "/products/cvc30ihap-1x1-sage.webp" },
