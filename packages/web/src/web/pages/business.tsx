@@ -30,11 +30,14 @@ function Lightbox({ src, name, cat, onClose }: { src: string; name: string; cat:
         alt={name}
         onClick={(e) => e.stopPropagation()}
         style={{
-          maxWidth: "min(800px, 90vw)",
-          maxHeight: "80vh",
-          objectFit: "contain",
+          // 원본이 세로형(3:4)이든 정사각형이든 목록과 똑같이 정사각형으로 보여준다
+          width: "min(640px, 90vw, 72vh)",
+          aspectRatio: "1 / 1",
+          objectFit: "cover",
+          objectPosition: "center center",
           display: "block",
           borderRadius: 2,
+          background: "#f5f5f5",
         }}
       />
       <div onClick={(e) => e.stopPropagation()} style={{ marginTop: 20, textAlign: "center" }}>
