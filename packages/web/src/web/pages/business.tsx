@@ -39,7 +39,7 @@ function Lightbox({ src, name, cat, onClose }: { src: string; name: string; cat:
       />
       <div onClick={(e) => e.stopPropagation()} style={{ marginTop: 20, textAlign: "center" }}>
         <p style={{ color: "#fff", fontSize: 14, fontWeight: 600, marginBottom: 4 }}>{name}</p>
-        <p style={{ color: "#aaa", fontSize: 11, letterSpacing: ".12em", textTransform: "uppercase" }}>{cat}</p>
+        <p style={{ color: "#bbb", fontSize: 12, letterSpacing: ".12em", textTransform: "uppercase" }}>{cat}</p>
       </div>
       <button
         onClick={onClose}
@@ -69,7 +69,7 @@ const W = {
   fg: "#111111",
   dim: "#666666",
   line: "#e5e5e5",
-  sub: "#999999",
+  sub: "#767676",
 } as const;
 
 function Footer() {
@@ -92,8 +92,8 @@ function Footer() {
         </div>
         <div>
           <h4 style={{ fontSize: 11, letterSpacing: ".15em", color: W.sub, marginBottom: 16, fontWeight: 600 }}>CONTACT</h4>
-          <p style={{ fontSize: 12, color: W.dim, lineHeight: 2 }}>031-543-6782</p>
-          <p style={{ fontSize: 12, color: W.dim, lineHeight: 2 }}>dagook1869@daum.net</p>
+          <p style={{ fontSize: 12, color: W.dim, lineHeight: 2 }}><a href="tel:031-543-6782" className="dg-contact-link">031-543-6782</a></p>
+          <p style={{ fontSize: 12, color: W.dim, lineHeight: 2 }}><a href="mailto:dagook1869@daum.net" className="dg-contact-link">dagook1869@daum.net</a></p>
           <p style={{ fontSize: 12, color: W.dim, lineHeight: 2 }}>경기도 포천시 가산면 메나리길 29</p>
         </div>
       </div>
@@ -106,46 +106,46 @@ function Footer() {
 
 const products: { code: string; name: string; cat: string; img: string; tag?: string; hideCaption?: boolean; specs?: { gauge?: string; inch?: string; needles?: string; qty?: string } }[] = [
   // ── 골지 ─────────────────────────────────────────────────────────
-  { code: "CM20SP140 2×1",      name: "CM20SP140 2×1",      cat: "골지", img: "/products/rib-2x1-white.png" },
-  { code: "CM20SP70 2×1",       name: "CM20SP70 2×1",       cat: "골지", img: "/products/rib-2x1-beige.png" },
-  { code: "CM30SP140 2×1",      name: "CM30SP140 2×1",      cat: "골지", img: "/products/rib-2x1-gray.png" },
-  { code: "CM30SP70 2×1",       name: "CM30SP70 2×1",       cat: "골지", img: "/products/golgi-2x1-orange-v.png" },
-  { code: "CM30이합 SP140 2×1", name: "CM30이합 SP140 2×1", cat: "골지", img: "/products/rib-2x1-navy.png" },
-  { code: "CM30이합 SP70 2×1",  name: "CM30이합 SP70 2×1",  cat: "골지", img: "/products/rib-2x1-gray.png" },
-  { code: "CVC30SP140 2×1",     name: "CVC30SP140 2×1",     cat: "골지", img: "/products/rib-2x1-beige.png" },
-  { code: "TC 65/35 SP140 2×1", name: "TC 65/35 SP140 2×1", cat: "골지", img: "/products/tc-sp140-navy.png" },
-  { code: "TC 65/35 SP70 2×1",  name: "TC 65/35 SP70 2×1",  cat: "골지", img: "/products/tc-sp70-burgundy.png" },
-  { code: "C/Mo30 Varigate", name: "C/Mo 30 Varigate Golji", cat: "골지", img: "/products/cmo30-varigate-sage.png" },
-  { code: "C/Mo Slub Varigate", name: "C/Mo Slub Varigate Golji", cat: "골지", img: "/products/cmo-slub-varigate-cream.png"  },
-  { code: "DG-G04", name: "포인텔 골지",         cat: "골지", img: "/products/pointelle-cream-v3.png"  },
-  { code: "DG-G03", name: "스트라이프 8×2 골지", cat: "골지", img: "/products/stripe-golgi-navy-real.png" },
+  { code: "CM20SP140 2×1",      name: "CM20SP140 2×1",      cat: "골지", img: "/products/rib-2x1-white.webp" },
+  { code: "CM20SP70 2×1",       name: "CM20SP70 2×1",       cat: "골지", img: "/products/rib-2x1-beige.webp" },
+  { code: "CM30SP140 2×1",      name: "CM30SP140 2×1",      cat: "골지", img: "/products/rib-2x1-gray.webp" },
+  { code: "CM30SP70 2×1",       name: "CM30SP70 2×1",       cat: "골지", img: "/products/golgi-2x1-orange-v.webp" },
+  { code: "CM30이합 SP140 2×1", name: "CM30이합 SP140 2×1", cat: "골지", img: "/products/rib-2x1-navy.webp" },
+  { code: "CM30이합 SP70 2×1",  name: "CM30이합 SP70 2×1",  cat: "골지", img: "/products/rib-2x1-gray.webp" },
+  { code: "CVC30SP140 2×1",     name: "CVC30SP140 2×1",     cat: "골지", img: "/products/rib-2x1-beige.webp" },
+  { code: "TC 65/35 SP140 2×1", name: "TC 65/35 SP140 2×1", cat: "골지", img: "/products/tc-sp140-navy.webp" },
+  { code: "TC 65/35 SP70 2×1",  name: "TC 65/35 SP70 2×1",  cat: "골지", img: "/products/tc-sp70-burgundy.webp" },
+  { code: "C/Mo30 Varigate", name: "C/Mo 30 Variegated Golji", cat: "골지", img: "/products/cmo30-varigate-sage.webp" },
+  { code: "C/Mo Slub Varigate", name: "C/Mo Slub Variegated Golji", cat: "골지", img: "/products/cmo-slub-varigate-cream.webp"  },
+  { code: "DG-G04", name: "포인텔 골지",         cat: "골지", img: "/products/pointelle-cream-v3.webp"  },
+  { code: "DG-G03", name: "스트라이프 8×2 골지", cat: "골지", img: "/products/stripe-golgi-navy-real.webp" },
 
   // ── 후라이스 ──────────────────────────────────────────────────────
-  { code: "CM20단사 1×1",    name: "CM20단사 1×1 노스판",     cat: "후라이스", img: "/products/rib-1x1-beige.png" },
-  { code: "CM20이합 1×1",    name: "CM20이합 1×1 노스판",     cat: "후라이스", img: "/products/rib-1x1-gray.png" },
-  { code: "CM30단사 1×1",    name: "CM30단사 1×1 노스판",     cat: "후라이스", img: "/products/rib-1x1-white.png" },
-  { code: "CM30이합 1×1",    name: "CM30이합 1×1 노스판",     cat: "후라이스", img: "/products/rib-1x1-charcoal.png" },
-  { code: "CM40단사 1×1",    name: "CM40단사 1×1 노스판",     cat: "후라이스", img: "/products/rib-1x1-gray.png" },
-  { code: "CP CM40 PE75",    name: "CP이중지 CM40 PE75",      cat: "후라이스", img: "/products/daemaru-02.png" },
-  { code: "CVC20단사 1×1",   name: "CVC20단사 1×1 노스판",    cat: "후라이스", img: "/products/cvc20-1x1-ivory.png" },
-  { code: "CVC30단사 1×1",   name: "CVC30단사 1×1",           cat: "후라이스", img: "/products/cvc30-1x1-blush.png" },
-  { code: "CVC30이합 노스판", name: "CVC30이합 노스판",        cat: "후라이스", img: "/products/cvc30ihap-1x1-sage.png" },
-  { code: "CVC40 1×1",       name: "CVC40 1×1 노스판",        cat: "후라이스", img: "/products/cvc40-1x1-stone.png" },
-  { code: "DG-F03",          name: "스트라이프 1×1 후라이스", cat: "후라이스", img: "/products/stripe-fryce-1x1.jpg" },
-  { code: "TC 65/35 단사 1×1", name: "TC 65/35 단사 1×1",    cat: "후라이스", img: "/products/tc-single-ivory.png" },
-  { code: "TC 65/35 이합 1×1", name: "TC 65/35 이합 1×1",    cat: "후라이스", img: "/products/tc-double-green.png" },
-  { code: "T/W 1×1",          name: "T/W 1×1 Fryce",          cat: "후라이스", img: "/products/fryce-tencel-wool.png" },
+  { code: "CM20단사 1×1",    name: "CM20단사 1×1 노스판",     cat: "후라이스", img: "/products/rib-1x1-beige.webp" },
+  { code: "CM20이합 1×1",    name: "CM20이합 1×1 노스판",     cat: "후라이스", img: "/products/rib-1x1-gray.webp" },
+  { code: "CM30단사 1×1",    name: "CM30단사 1×1 노스판",     cat: "후라이스", img: "/products/rib-1x1-white.webp" },
+  { code: "CM30이합 1×1",    name: "CM30이합 1×1 노스판",     cat: "후라이스", img: "/products/rib-1x1-charcoal.webp" },
+  { code: "CM40단사 1×1",    name: "CM40단사 1×1 노스판",     cat: "후라이스", img: "/products/rib-1x1-gray.webp" },
+  { code: "CP CM40 PE75",    name: "CP이중지 CM40 PE75",      cat: "후라이스", img: "/products/daemaru-02.webp" },
+  { code: "CVC20단사 1×1",   name: "CVC20단사 1×1 노스판",    cat: "후라이스", img: "/products/cvc20-1x1-ivory.webp" },
+  { code: "CVC30단사 1×1",   name: "CVC30단사 1×1",           cat: "후라이스", img: "/products/cvc30-1x1-blush.webp" },
+  { code: "CVC30이합 노스판", name: "CVC30이합 노스판",        cat: "후라이스", img: "/products/cvc30ihap-1x1-sage.webp" },
+  { code: "CVC40 1×1",       name: "CVC40 1×1 노스판",        cat: "후라이스", img: "/products/cvc40-1x1-stone.webp" },
+  { code: "DG-F03",          name: "스트라이프 1×1 후라이스", cat: "후라이스", img: "/products/stripe-fryce-1x1.webp" },
+  { code: "TC 65/35 단사 1×1", name: "TC 65/35 단사 1×1",    cat: "후라이스", img: "/products/tc-single-ivory.webp" },
+  { code: "TC 65/35 이합 1×1", name: "TC 65/35 이합 1×1",    cat: "후라이스", img: "/products/tc-double-green.webp" },
+  { code: "T/W 1×1",          name: "T/W 1×1 Fraise",          cat: "후라이스", img: "/products/fryce-tencel-wool.webp" },
 
   // ── 와플 ──────────────────────────────────────────────────────────
-  { code: "와플 16S SP 70", name: "와플 16S SP 70", cat: "와플", img: "/products/waffle-20s-drape.png" },
+  { code: "와플 16S SP 70", name: "와플 16S SP 70", cat: "와플", img: "/products/waffle-20s-drape.webp" },
 
-  { code: "MACHINE-01", name: "쌍용 환편기", cat: "편직기계", img: "/products/machine-ssangyong-01.jpg",
+  { code: "MACHINE-01", name: "쌍용 환편기", cat: "편직기계", img: "/products/machine-ssangyong-01.webp",
     specs: { gauge: "18G · 22G", inch: "36\" · 32\"", needles: "2064 / 2356 / 2454 / 2064 / 1800 / 1680", qty: "36\" 1대  ·  32\" 4대" } },
-  { code: "MACHINE-02", name: "Orizio 환편기", cat: "편직기계", img: "/products/machine-keumyong-01.jpg",
+  { code: "MACHINE-02", name: "Orizio 환편기", cat: "편직기계", img: "/products/machine-keumyong-01.webp",
     specs: { gauge: "18G · 24G · 13.5G", inch: "36\" · 32\"", needles: "2064 / 1560 / 2412 / 1320 / 1680 / 1800", qty: "36\" 2대  ·  32\" 4대" } },
-  { code: "MACHINE-03", name: "금용 환편기", cat: "편직기계", img: "/products/machine-keumyong-02.png",
+  { code: "MACHINE-03", name: "금용 환편기", cat: "편직기계", img: "/products/machine-keumyong-02.webp",
     specs: { gauge: "13.5G · 18G · 20G", inch: "36\"", needles: "2064 / 2280 / 2208 / 1584", qty: "36\" 6대" } },
-  { code: "MACHINE-04", name: "경보 환편기", cat: "편직기계", img: "/machines/machine-kyungbo-01.png",
+  { code: "MACHINE-04", name: "경보 환편기", cat: "편직기계", img: "/machines/machine-kyungbo-01.webp",
     specs: { gauge: "18G · 22G", inch: "36\" · 32\"", needles: "2064 / 1800", qty: "36\" 2대  ·  32\" 3대" } },
 ];
 
@@ -159,7 +159,16 @@ export default function Business() {
     document.body.classList.add("light-page");
     return () => document.body.classList.remove("light-page");
   }, []);
-  const [activeTab, setActiveTab] = useState<Tab>("all");
+  const [activeTab, setActiveTab] = useState<Tab>(() => {
+    const c = new URLSearchParams(window.location.search).get("cat");
+    return (TABS as readonly string[]).includes(c ?? "") ? (c as Tab) : "all";
+  });
+  // 메인에서 분류를 눌러 들어오면 아카이브로 바로 이동
+  useEffect(() => {
+    if (window.location.hash === "#archive") {
+      setTimeout(() => document.getElementById("archive")?.scrollIntoView({ behavior: "smooth" }), 150);
+    }
+  }, []);
   const [hoveredIdx, setHoveredIdx] = useState<number | null>(null);
   const [lightbox, setLightbox] = useState<{ src: string; name: string; cat: string } | null>(null);
   const filtered = (activeTab === "all" ? products : products.filter((p) => p.cat === activeTab))
@@ -172,7 +181,7 @@ export default function Business() {
 
       {/* Page Hero */}
       <div className="biz-hero" style={{ padding: "64px 36px 64px", borderBottom: `1px solid ${W.line}` }}>
-        <p style={{ fontSize: 10, letterSpacing: ".25em", color: W.sub, marginBottom: 16, textTransform: "uppercase", fontFamily: "Pretendard Variable, Pretendard, sans-serif" }}>PRODUCTS</p>
+        <p style={{ fontSize: 11, letterSpacing: ".25em", color: W.sub, marginBottom: 16, textTransform: "uppercase", fontFamily: "Pretendard Variable, Pretendard, sans-serif" }}>PRODUCTS</p>
         <h1 style={{ fontSize: 32, fontWeight: 700, color: W.fg, lineHeight: 1.1, letterSpacing: "-.02em", marginBottom: 16, fontFamily: "Pretendard Variable, Pretendard, sans-serif" }}>
           Construction / 편직 구조
         </h1>
@@ -184,7 +193,7 @@ export default function Business() {
       {/* Unit 01 — 편직/생지 */}
       <div className="biz-two-col" style={{ display: "grid", gridTemplateColumns: "1fr 1fr", borderBottom: `1px solid ${W.line}` }}>
         <div style={{ padding: "64px 36px" }}>
-          <p style={{ fontSize: 10, letterSpacing: ".2em", color: W.sub, marginBottom: 28 }}>UNIT 01 — 편직 / 생지</p>
+          <p style={{ fontSize: 11, letterSpacing: ".2em", color: W.sub, marginBottom: 28 }}>UNIT 01 — 편직 / 생지</p>
           <h2 style={{ fontSize: "clamp(22px,3vw,36px)", fontWeight: 700, color: W.fg, marginBottom: 24, lineHeight: 1.3 }}>편직 / 생지</h2>
           <p style={{ fontSize: 14, color: W.dim, lineHeight: 1.9, marginBottom: 32 }}>
             최신 고성능 환편기와 다양한 게이지의 설비 인프라를 통해, 어떠한 샘플 스펙에도 즉각적으로 대응하는 탄탄한 생산 기반을 갖추고 있습니다.
@@ -198,15 +207,15 @@ export default function Business() {
           </div>
         </div>
         <div className="biz-unit-img" style={{ overflow: "hidden", padding: "32px 32px 32px 0" }}>
-          <img src="/hwoasung/knitting_unit_keumyong.png" alt="편직 생지" style={{ width: "100%", height: "100%", objectFit: "cover", display: "block", minHeight: 360 }} />
+          <img src="/hwoasung/knitting_unit_keumyong.webp" alt="편직 생지" loading="lazy" decoding="async" style={{ width: "100%", height: "100%", objectFit: "cover", display: "block", minHeight: 360 }} />
         </div>
       </div>
 
       {/* Archive */}
-      <div className="biz-archive" style={{ padding: "64px 36px" }}>
+      <div id="archive" className="biz-archive" style={{ padding: "64px 36px", scrollMarginTop: 60 }}>
         <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-end", flexWrap: "wrap", gap: 16, marginBottom: 40 }}>
           <div>
-            <p style={{ fontSize: 10, letterSpacing: ".2em", color: W.sub, marginBottom: 12 }}>ARCHIVE</p>
+            <p style={{ fontSize: 11, letterSpacing: ".2em", color: W.sub, marginBottom: 12 }}>ARCHIVE</p>
             <h2 style={{ fontSize: "clamp(24px,3.5vw,44px)", fontWeight: 700, color: W.fg }}>제품 아카이브</h2>
           </div>
         </div>
@@ -248,6 +257,8 @@ export default function Business() {
                 <img
                   src={p.img}
                   alt={p.name}
+                  loading="lazy"
+                  decoding="async"
                   style={{
                     width: "100%",
                     height: "100%",
@@ -268,12 +279,12 @@ export default function Business() {
                 )}
               </div>
               {!p.hideCaption && <p style={{ fontSize: 12, fontWeight: 600, color: W.fg, marginBottom: 4, lineHeight: 1.5, letterSpacing: ".01em" }}>{p.name}</p>}
-              {!p.hideCaption && <p style={{ fontSize: 10, color: W.sub, letterSpacing: ".12em", textTransform: "uppercase" }}>{p.cat}</p>}
+              {!p.hideCaption && <p style={{ fontSize: 11, color: W.sub, letterSpacing: ".12em", textTransform: "uppercase" }}>{p.cat}</p>}
               {p.specs && (
                 <div style={{ marginTop: 8, display: "flex", flexDirection: "column", gap: 3 }}>
-                  {p.specs.gauge && <p style={{ fontSize: 10, color: W.dim, margin: 0 }}><span style={{ color: W.sub, marginRight: 6 }}>G</span>{p.specs.gauge}</p>}
-                  {p.specs.inch && <p style={{ fontSize: 10, color: W.dim, margin: 0 }}><span style={{ color: W.sub, marginRight: 6 }}>IN</span>{p.specs.inch}</p>}
-                  {p.specs.qty && <p style={{ fontSize: 10, color: W.dim, margin: 0, fontWeight: 600 }}>{p.specs.qty}</p>}
+                  {p.specs.gauge && <p style={{ fontSize: 11, color: W.dim, margin: 0 }}><span style={{ color: W.sub, marginRight: 6 }}>G</span>{p.specs.gauge}</p>}
+                  {p.specs.inch && <p style={{ fontSize: 11, color: W.dim, margin: 0 }}><span style={{ color: W.sub, marginRight: 6 }}>IN</span>{p.specs.inch}</p>}
+                  {p.specs.qty && <p style={{ fontSize: 11, color: W.dim, margin: 0, fontWeight: 600 }}>{p.specs.qty}</p>}
                 </div>
               )}
             </div>
@@ -283,7 +294,7 @@ export default function Business() {
 
       {/* Process */}
       <div className="biz-process" style={{ background: "#f7f7f7", borderTop: `1px solid ${W.line}`, padding: "72px 36px" }}>
-        <p style={{ fontSize: 10, letterSpacing: ".2em", color: W.sub, marginBottom: 16 }}>PROCESS</p>
+        <p style={{ fontSize: 11, letterSpacing: ".2em", color: W.sub, marginBottom: 16 }}>PROCESS</p>
         <h2 style={{ fontSize: "clamp(24px,3.5vw,44px)", fontWeight: 700, color: W.fg, marginBottom: 56 }}>샘플부터 납품까지</h2>
         <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(200px, 1fr))", gap: 2 }}>
           {[
@@ -293,7 +304,7 @@ export default function Business() {
             { step: "04", title: "본 납품", desc: "샘플 승인 후 일정 협의하여 대량 생산 및 납품." },
           ].map((s) => (
             <div key={s.step} style={{ background: "#fff", padding: "40px 28px", border: `1px solid ${W.line}` }}>
-              <span style={{ fontSize: 10, letterSpacing: ".22em", color: W.sub, display: "block", marginBottom: 20 }}>{s.step}</span>
+              <span style={{ fontSize: 11, letterSpacing: ".22em", color: W.sub, display: "block", marginBottom: 20 }}>{s.step}</span>
               <h3 style={{ fontSize: 17, fontWeight: 600, color: W.fg, marginBottom: 14 }}>{s.title}</h3>
               <p style={{ fontSize: 13, color: W.dim, lineHeight: 1.9, fontWeight: 300 }}>{s.desc}</p>
             </div>

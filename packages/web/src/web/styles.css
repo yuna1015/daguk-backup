@@ -684,3 +684,14 @@ div[style*="Made with"],
 a[href*="runable"] {
   display: none !important;
 }
+
+/* 전화·메일 링크: 글자 모양은 그대로, 마우스를 올리면 밑줄 */
+.dg-contact-link {
+  color: inherit;
+  text-decoration: none;
+  text-underline-offset: 3px;
+}
+.dg-contact-link:hover,
+.dg-contact-link:focus-visible {
+  text-decoration: underline;
+}

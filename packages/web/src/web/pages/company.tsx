@@ -30,8 +30,8 @@ function Footer() {
         </div>
         <div>
           <h4>Contact</h4>
-          <p>031-543-6782</p>
-          <p>dagook1869@daum.net</p>
+          <p><a href="tel:031-543-6782" className="dg-contact-link">031-543-6782</a></p>
+          <p><a href="mailto:dagook1869@daum.net" className="dg-contact-link">dagook1869@daum.net</a></p>
           <p>경기도 포천시 가산면 메나리길 29</p>
         </div>
       </div>
@@ -98,7 +98,7 @@ export default function Company() {
             { n: "03", title: "30년 파트너십", desc: "단순 거래가 아닌 지속적인 협력 관계를 추구합니다. 신규 브랜드도 장기 파트너로 성장시킵니다." },
           ].map((v) => (
             <div key={v.n} style={{ background: "var(--bg)", padding: "48px 32px" }}>
-              <span style={{ fontSize: 10, letterSpacing: ".22em", color: "var(--glow)", display: "block", marginBottom: 20 }}>{v.n}</span>
+              <span style={{ fontSize: 11, letterSpacing: ".22em", color: "var(--glow)", display: "block", marginBottom: 20 }}>{v.n}</span>
               <h3 style={{ fontFamily: "var(--kr)", fontSize: 22, fontWeight: 600, color: "var(--fg)", marginBottom: 18 }}>{v.title}</h3>
               <p style={{ fontSize: 14, color: "var(--dim)", lineHeight: 1.9, fontWeight: 300 }}>{v.desc}</p>
             </div>
@@ -141,8 +141,14 @@ export default function Company() {
               { label: "EMAIL", value: "dagook1869@daum.net" },
             ].map((item) => (
               <div key={item.label} style={{ display: "flex", gap: 32, padding: "20px 0", borderBottom: "1px solid var(--line)" }}>
-                <span style={{ fontSize: 10, letterSpacing: ".22em", color: "var(--dim)", textTransform: "uppercase", width: 72, flexShrink: 0, paddingTop: 2 }}>{item.label}</span>
-                <span style={{ fontSize: 14, color: "var(--fg)", fontWeight: 300 }}>{item.value}</span>
+                <span style={{ fontSize: 11, letterSpacing: ".22em", color: "var(--dim)", textTransform: "uppercase", width: 72, flexShrink: 0, paddingTop: 2 }}>{item.label}</span>
+                {item.label === "TEL" ? (
+                  <a href={`tel:${item.value}`} className="dg-contact-link" style={{ fontSize: 14, color: "var(--fg)", fontWeight: 300 }}>{item.value}</a>
+                ) : item.label === "EMAIL" ? (
+                  <a href={`mailto:${item.value}`} className="dg-contact-link" style={{ fontSize: 14, color: "var(--fg)", fontWeight: 300 }}>{item.value}</a>
+                ) : (
+                  <span style={{ fontSize: 14, color: "var(--fg)", fontWeight: 300 }}>{item.value}</span>
+                )}
               </div>
             ))}
             <p style={{ marginTop: 20, fontSize: 11, color: "var(--dim)" }}>※ 방문 전 사전 연락 바랍니다</p>

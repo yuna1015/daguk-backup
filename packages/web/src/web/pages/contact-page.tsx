@@ -31,8 +31,8 @@ function Footer() {
         </div>
         <div>
           <h4>Contact</h4>
-          <p>031-543-6782</p>
-          <p>dagook1869@daum.net</p>
+          <p><a href="tel:031-543-6782" className="dg-contact-link">031-543-6782</a></p>
+          <p><a href="mailto:dagook1869@daum.net" className="dg-contact-link">dagook1869@daum.net</a></p>
           <p>경기도 포천시 가산면 메나리길 29</p>
         </div>
       </div>
@@ -108,8 +108,14 @@ export default function ContactPage() {
             <div style={{ borderTop: "1px solid var(--line)" }}>
               {info.map((item) => (
                 <div key={item.label} style={{ display: "flex", gap: 28, padding: "18px 0", borderBottom: "1px solid var(--line)" }}>
-                  <span style={{ fontSize: 10, letterSpacing: ".22em", color: "var(--dim)", textTransform: "uppercase", width: 68, flexShrink: 0, paddingTop: 2 }}>{item.label}</span>
-                  <span style={{ fontSize: 14, color: "var(--fg)", fontWeight: 300, lineHeight: 1.7 }}>{item.value}</span>
+                  <span style={{ fontSize: 11, letterSpacing: ".22em", color: "var(--dim)", textTransform: "uppercase", width: 68, flexShrink: 0, paddingTop: 2 }}>{item.label}</span>
+                  {item.label === "TEL" ? (
+                    <a href={`tel:${item.value}`} className="dg-contact-link" style={{ fontSize: 14, color: "var(--fg)", fontWeight: 300, lineHeight: 1.7 }}>{item.value}</a>
+                  ) : item.label === "EMAIL" ? (
+                    <a href={`mailto:${item.value}`} className="dg-contact-link" style={{ fontSize: 14, color: "var(--fg)", fontWeight: 300, lineHeight: 1.7 }}>{item.value}</a>
+                  ) : (
+                    <span style={{ fontSize: 14, color: "var(--fg)", fontWeight: 300, lineHeight: 1.7 }}>{item.value}</span>
+                  )}
                 </div>
               ))}
             </div>
@@ -127,7 +133,7 @@ export default function ContactPage() {
                 <h3 style={{ fontFamily: "var(--kr)", fontSize: 24, fontWeight: 700, color: "var(--fg)", marginBottom: 12 }}>문의가 접수되었습니다.</h3>
                 <p style={{ fontSize: 14, color: "var(--dim)", lineHeight: 1.9 }}>
                   영업일 기준 1~2일 내로 연락드리겠습니다.<br />
-                  급하신 경우 031-543-6782로 전화 주세요.
+                  급하신 경우 <a href="tel:031-543-6782" className="dg-contact-link">031-543-6782</a>로 전화 주세요.
                 </p>
                 <button className="dg-btn-ghost" style={{ marginTop: 32 }}
                   onClick={() => { setSubmitted(false); setForm({ company: "", name: "", tel: "", email: "", type: "", message: "" }); }}>

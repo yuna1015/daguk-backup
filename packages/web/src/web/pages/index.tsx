@@ -92,9 +92,10 @@ function Hero() {
         loop
         playsInline
         preload="auto"
+        poster="/hwoasung/hero-poster.webp"
         style={{ willChange: "transform", filter: "saturate(0.9) contrast(1.05)" }}
       >
-        <source src="/hwoasung/hero-bg.mp4" type="video/mp4" />
+        <source src="/hwoasung/hero-bg-1080.mp4" type="video/mp4" />
       </video>
       <div className="dg-hero-veil" />
 
@@ -137,7 +138,7 @@ function CompanyBlock() {
 
         <div className="dg-metrics reveal-stagger" style={{ marginTop: 60 }}>
           {[
-            { num: "1991", lbl: "Founded", sub: "30년+ 장력" },
+            { num: "1991", lbl: "Founded", sub: "30년+ 업력" },
             { num: "25+", lbl: "Circular Knitting", sub: "원통 편직기" },
             { num: "24h", lbl: "Production Line", sub: "풀 가동" },
             { num: "100%", lbl: "In-house Production", sub: "자체 생산" },
@@ -156,12 +157,13 @@ function CompanyBlock() {
 // ─── Products ─────────────────────────────────────────────────────────────────
 function Products() {
   const [, navigate] = useLocation();
+  // cat: 제품 페이지(/business)에서 바로 걸러 보여줄 분류
   const items = [
-    { i: "01", en: "Rib", kr: "립 편직" },
-    { i: "02", en: "Golgi", kr: "골지 편직" },
-    { i: "03", en: "Fryce", kr: "후라이스" },
-    { i: "04", en: "Waffle Knit", kr: "와플 편직" },
-    { i: "05", en: "Machine Spec", kr: "편직 기계 사양" },
+    { i: "01", en: "Rib", kr: "립 편직", cat: "" },
+    { i: "02", en: "Golji Rib", kr: "골지 편직", cat: "골지" },
+    { i: "03", en: "Fraise", kr: "후라이스", cat: "후라이스" },
+    { i: "04", en: "Waffle Knit", kr: "와플 편직", cat: "와플" },
+    { i: "05", en: "Machine Spec", kr: "편직 기계 사양", cat: "편직기계" },
   ];
 
   return (
@@ -181,7 +183,7 @@ function Products() {
             <div
               key={item.i}
               className="prow"
-              onClick={() => navigate("/business")}
+              onClick={() => navigate(item.cat ? `/business?cat=${encodeURIComponent(item.cat)}#archive` : "/business#archive")}
               style={{ cursor: "pointer" }}
             >
               <span className="pi">{item.i}</span>
@@ -211,14 +213,18 @@ function Location() {
         <div className="reveal dg-location-grid" style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 48, alignItems: "start" }}>
           <div style={{ borderTop: "1px solid var(--line)", paddingTop: 32, display: "flex", flexDirection: "column", gap: 20 }}>
             {[
-              { lbl: "주소", val: "경기도 포천시 가산면 메나리길 29" },
-              { lbl: "전화", val: "031-543-6782" },
-              { lbl: "이메일", val: "dagook1869@daum.net" },
-              { lbl: "운영시간", val: "평일 09:00 – 18:00" },
+              { lbl: "주소", val: "경기도 포천시 가산면 메나리길 29", href: "" },
+              { lbl: "전화", val: "031-543-6782", href: "tel:031-543-6782" },
+              { lbl: "이메일", val: "dagook1869@daum.net", href: "mailto:dagook1869@daum.net" },
+              { lbl: "운영시간", val: "평일 09:00 – 18:00", href: "" },
             ].map((r) => (
               <div key={r.lbl} style={{ display: "flex", gap: 24 }}>
-                <span style={{ fontSize: 11, letterSpacing: ".2em", color: "var(--dim)", textTransform: "uppercase", minWidth: 64, paddingTop: 2 }}>{r.lbl}</span>
-                <span style={{ fontSize: 15, fontWeight: 300, color: "var(--fg)", lineHeight: 1.6 }}>{r.val}</span>
+                <span style={{ fontSize: 12, letterSpacing: ".2em", color: "var(--dim)", textTransform: "uppercase", minWidth: 64, paddingTop: 2 }}>{r.lbl}</span>
+                {r.href ? (
+                  <a href={r.href} className="dg-contact-link" style={{ fontSize: 15, fontWeight: 300, color: "var(--fg)", lineHeight: 1.6 }}>{r.val}</a>
+                ) : (
+                  <span style={{ fontSize: 15, fontWeight: 300, color: "var(--fg)", lineHeight: 1.6 }}>{r.val}</span>
+                )}
               </div>
             ))}
           </div>
@@ -256,14 +262,14 @@ function Footer() {
         </div>
         <div>
           <h4>Contact</h4>
-          <p>031-543-6782</p>
-          <p>dagook1869@daum.net</p>
+          <p><a href="tel:031-543-6782" className="dg-contact-link">031-543-6782</a></p>
+          <p><a href="mailto:dagook1869@daum.net" className="dg-contact-link">dagook1869@daum.net</a></p>
           <p>경기도 포천시 가산면 메나리길 29</p>
         </div>
       </div>
       <div style={{ maxWidth: 1180, margin: "0 auto", borderTop: "1px solid rgba(255,255,255,0.1)", marginTop: 32, paddingTop: 20, fontSize: 12, opacity: 0.5, lineHeight: 2 }}>
         <p>상호명: 다국텍스타일 &nbsp;|&nbsp; 대표자: 이창업 &nbsp;|&nbsp; 사업자등록번호: 207-72-62958</p>
-        <p>주소: 경기도 포천시 가산면 메나리길 29 &nbsp;|&nbsp; TEL: 031-543-6782 &nbsp;|&nbsp; FAX: 031-543-6792 &nbsp;|&nbsp; HP: 010-3213-1828</p>
+        <p>주소: 경기도 포천시 가산면 메나리길 29 &nbsp;|&nbsp; TEL: <a href="tel:031-543-6782" className="dg-contact-link">031-543-6782</a> &nbsp;|&nbsp; FAX: 031-543-6792 &nbsp;|&nbsp; HP: <a href="tel:010-3213-1828" className="dg-contact-link">010-3213-1828</a></p>
       </div>
       <p className="dg-copy">© {new Date().getFullYear()} Daguk Textile. All rights reserved.</p>
     </footer>
