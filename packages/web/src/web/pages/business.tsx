@@ -140,7 +140,7 @@ const products: { code: string; name: string; cat: string; img: string; tag?: st
   { code: "T/W 1×1",          name: "T/W 1×1 Fraise",          cat: "후라이스", img: "/products/fryce-tencel-wool.webp" },
 
   // ── 와플 ──────────────────────────────────────────────────────────
-  { code: "와플 16S SP 70", name: "와플 16S SP 70", cat: "와플", img: "/products/waffle-20s-drape.webp" },
+  { code: "와플 16S SP 70", name: "와플 16S SP 70", cat: "와플", img: "/products/waffle-20s-drape-r180.webp" },
 
   { code: "MACHINE-01", name: "쌍용 환편기", cat: "편직기계", img: "/products/machine-ssangyong-01.webp",
     specs: { gauge: "18G · 22G", inch: "36\" · 32\"", needles: "2064 / 2356 / 2454 / 2064 / 1800 / 1680", qty: "36\" 1대  ·  32\" 4대" } },
