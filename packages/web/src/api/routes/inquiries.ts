@@ -17,7 +17,7 @@ const createSchema = z.object({
   message: z.string().min(1),
 });
 
-// 문의 내용을 메일 HTML에 넣기 전에 태그로 해석되지 않도록 바꿔준다
+// 문의 내용을 메일 HTML에 넣기 전에 태그로 해석되지 않도록 바꿔준다 (<, > 등)
 const esc = (s: string | undefined | null) =>
   (s ?? "-").replace(/[&<>"']/g, (ch) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[ch]!);
 
