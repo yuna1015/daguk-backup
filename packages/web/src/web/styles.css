@@ -698,3 +698,13 @@ a[href*="runable"] {
 .dg-contact-link:focus-visible {
   text-decoration: underline;
 }
+
+/* 상단 메뉴 상호: 하단과 같은 글꼴, 메뉴 높이에 맞춘 크기 */
+.dg-nav-brand {
+  font-size: 19px;
+  line-height: 1;
+  white-space: nowrap;
+}
+@media (max-width: 720px) {
+  .dg-nav-brand { font-size: 17px; }
+}
