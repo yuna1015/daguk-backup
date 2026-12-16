@@ -1,4 +1,5 @@
 import { useEffect } from "react";
+import { DGSymbol } from "./DGSymbol";
 import { NavBar } from "./NavBar";
 import { useLocation } from "wouter";
 
@@ -19,7 +20,7 @@ function Footer() {
     <footer className="dg-footer">
       <div className="dg-fwrap">
         <div>
-          <div className="dg-fbrand">Daguk Textile</div>
+          <div className="dg-fbrand"><DGSymbol width={34} /><span>Daguk Textile</span></div>
           <p style={{ marginTop: 12 }}>다국텍스타일</p>
         </div>
         <div>

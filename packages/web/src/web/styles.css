@@ -230,7 +230,7 @@
   line-height: 1;
 }
 .hero-brand-sym {
-  width: clamp(28px, 4vw, 56px);
+  width: clamp(40px, 5.4vw, 78px);
   height: auto;
   opacity: .9;
   flex-shrink: 0;
@@ -457,6 +457,9 @@
   opacity: .85;
 }
 .dg-fbrand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
   font-family: var(--kr);
   font-size: 22px;
   font-weight: 700;
