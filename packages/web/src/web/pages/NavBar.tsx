@@ -1,5 +1,6 @@
 import { useState, useEffect } from "react";
 import { useLocation } from "wouter";
+import { DGSymbol } from "./DGSymbol";
 
 const LINKS = [
   { l: "Company", p: "/company" },
@@ -38,7 +39,7 @@ export function NavBar({ active, dark = false }: { active?: string; dark?: boole
           background: "none", border: "none", cursor: "pointer",
           display: "flex", alignItems: "center", gap: 10, padding: 0, flexShrink: 0,
         }}>
-          <span className="dg-fbrand dg-nav-brand" style={{ color: dark ? "#ffffff" : "#111111" }}>Daguk Textile</span>
+          <DGSymbol className="dg-nav-sym" color={dark ? "#ffffff" : "#111111"} width={38} />
         </button>
 
         {/* 데스크탑: 링크 */}
