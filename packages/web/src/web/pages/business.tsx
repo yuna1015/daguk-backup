@@ -82,8 +82,7 @@ function Footer() {
     <footer style={{ background: "#f7f7f7", borderTop: `1px solid ${W.line}`, padding: "56px 36px 32px" }}>
       <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(180px, 1fr))", gap: 40, marginBottom: 48 }}>
         <div>
-          <div className="dg-fbrand" style={{ marginBottom: 12, color: "#111" }}><DGSymbol width={34} /><span>Daguk Textile</span></div>
-          <p style={{ fontSize: 12, color: W.dim, lineHeight: 1.8 }}>다국텍스타일</p>
+          <div className="dg-fbrand" style={{ color: "#111" }}><DGSymbol width={34} /><span>다국텍스타일</span></div>
         </div>
         <div>
           <h4 style={{ fontSize: 11, letterSpacing: ".15em", color: W.sub, marginBottom: 16, fontWeight: 600 }}>NAVIGATE</h4>

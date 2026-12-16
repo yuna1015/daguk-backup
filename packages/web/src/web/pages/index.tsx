@@ -249,8 +249,7 @@ function Footer() {
     <footer className="dg-footer">
       <div className="dg-fwrap">
         <div>
-          <div className="dg-fbrand"><DGSymbol width={34} /><span>Daguk Textile</span></div>
-          <p style={{ marginTop: 12 }}>다국텍스타일</p>
+          <div className="dg-fbrand"><DGSymbol width={34} /><span>다국텍스타일</span></div>
         </div>
         <div>
           <h4>Navigate</h4>
